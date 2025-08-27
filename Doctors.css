@@ -1,0 +1,154 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.Header {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 70px;
+    padding-right: 50px;
+    height: 50px;
+    align-items: center;
+
+}
+
+.list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.head h1 {
+    height: 150px;
+    background-color: #528bdb;
+    color: white;
+    margin-top: 40px;
+    padding-top: 50px;
+    padding-left: 50px;
+}
+
+.text h1 {
+    padding-top: 30px;
+    text-align: center;
+
+
+}
+
+.container {
+    margin-top: 80px;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.Neurology i {
+    margin-top: 10px;
+}
+
+.image1 img {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.image1 button {
+    width: 90px;
+    height: 25px;
+    border: none;
+    border-radius: 15px;
+    background-color: #528bdb;
+    color: white;
+    margin-top: 10px;
+}
+
+.image2 img {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+
+}
+
+.image2 button {
+    width: 90px;
+    height: 25px;
+    border: none;
+    border-radius: 15px;
+    background-color: #528bdb;
+    color: white;
+    margin-top: 10px;
+}
+
+
+
+.image3 img {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.image3 button {
+    width: 90px;
+    height: 25px;
+    border: none;
+    border-radius: 15px;
+    background-color: #528bdb;
+    color: white;
+    margin-top: 10px;
+}
+
+.footer {
+    margin-top: 100px;
+    background-color: #528bdb;
+    height: 200px;
+    padding-top: 50px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.left1 p {
+    padding-top: 10px;
+    width: 300px;
+}
+
+.Left2 ul {
+    list-style: none;
+    padding-top: 10px;
+}
+
+.left2 li {
+    font-size: 20px;
+}
+
+.right1 ul {
+    list-style: none;
+    padding-top: 10px;
+}
+
+.right1 li {
+    font-size: 20px;
+}
+
+.right2 ul {
+    list-style: none;
+    padding-top: 10px;
+}
+
+.right2 li {
+    list-style: none;
+    padding-top: 10px;
+}
+.footer2 {
+    padding-top: 20px;
+    margin-top: 150px;
+    text-align: center;
+}
+
+.footer2 span {
+    color: blue;
+}
